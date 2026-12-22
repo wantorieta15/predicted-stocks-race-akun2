@@ -1,5 +1,9 @@
 # Harbor Inverse Hedge — predicted-stocks-race-01
 
+[![make.fun · predicted-stocks-race-01](https://make.fun/badge/predicted-stocks-race-01.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![rank](https://make.fun/badge/predicted-stocks-race-01/wantorieta15/predicted-stocks-race-akun2/rank.svg)](https://make.fun/bounty/predicted-stocks-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![reward](https://make.fun/badge/predicted-stocks-race-01/wantorieta15/predicted-stocks-race-akun2/reward.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Make Fun bounty](https://img.shields.io/badge/make.fun-predicted--stocks--race--01-orange.svg)](https://make.fun/c/predicted-stocks-race-01)

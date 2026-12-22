@@ -289,6 +289,12 @@ def main() -> int:
     if len(commit8) != 8 or any(c not in "0123456789abcdef" for c in commit8):
         print("error: RACE_COMMIT8 must be the 8-char commit prefix", file=sys.stderr)
         return 2
+    # Entry cutoff: never open new tranches after 20:30 UTC (30 min before
+    # the 21:00 UTC close) so every fill has time to settle in-window.
+    now = datetime.now(timezone.utc)
+    if (now.hour, now.minute) >= (20, 30) and now.hour < 23:
+        print("error: past 20:30 UTC entry cutoff; not opening new tranches", file=sys.stderr)
+        return 2
     return HarborInverseHedge(PredictedClient(api_key), commit8).run()
 
 
